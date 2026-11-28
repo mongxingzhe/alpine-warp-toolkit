@@ -1,0 +1,7 @@
+*.tar.gz
+*.conf
+*.toml
+*.pem
+*.key
+*.env
+backup/
