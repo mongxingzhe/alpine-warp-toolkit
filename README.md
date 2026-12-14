@@ -18,6 +18,10 @@ sh /root/install-nat-vps-v3.sh
 wget -O /root/install-nat-vps-v3.sh https://raw.githubusercontent.com/mongxingzhe/alpine-warp-toolkit/main/install-nat-vps-v3.sh && chmod +x /root/install-nat-vps-v3.sh && sh /root/install-nat-vps-v3.sh
 ```
 
+## 手动安装：Alpine LXC + sing-box VLESS Reality
+
+如果只需要 sing-box + VLESS TCP + Reality + Vision（不安装 WARP / Hysteria2），请参考：[Alpine LXC NAT VPS 手动安装指南](docs/alpine-lxc-vless-reality-manual.md)。该指南记录了 Alpine 3.21 x86_64 LXC 环境下 sing-box 1.14.9 musl 二进制安装、OpenRC 服务、Reality 配置、NAT 端口映射和 NekoBox 导入格式。
+
 ## 安装脚本
 
 - [install-nat-vps-v3.sh](install-nat-vps-v3.sh)
